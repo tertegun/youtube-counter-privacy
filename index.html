@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kebijakan Privasi - YouTube Video Counter</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    
+    h1 {
+      color: #FF0000;
+      margin-bottom: 10px;
+      font-size: 2em;
+    }
+    
+    .last-updated {
+      color: #666;
+      font-size: 0.9em;
+      margin-bottom: 30px;
+    }
+    
+    h2 {
+      color: #333;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      font-size: 1.5em;
+      border-bottom: 2px solid #FF0000;
+      padding-bottom: 5px;
+    }
+    
+    p {
+      margin-bottom: 15px;
+      text-align: justify;
+    }
+    
+    ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+    
+    li {
+      margin-bottom: 8px;
+    }
+    
+    .highlight {
+      background: #fff3cd;
+      padding: 15px;
+      border-left: 4px solid #ffc107;
+      margin: 20px 0;
+      border-radius: 5px;
+    }
+    
+    .contact {
+      background: #e7f3ff;
+      padding: 20px;
+      border-radius: 5px;
+      margin-top: 30px;
+    }
+    
+    strong {
+      color: #FF0000;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Kebijakan Privasi</h1>
+    <h3>YouTube Video Counter Extension</h3>
+    <p class="last-updated">Terakhir diperbarui: 9 Januari 2026</p>
+    
+    <div class="highlight">
+      <strong>Ringkasan Singkat:</strong> Extension ini TIDAK mengumpulkan, menyimpan, atau membagikan data pribadi Anda ke server eksternal. Semua data disimpan secara lokal di browser Anda dan disinkronkan melalui Chrome Sync milik Google.
+    </div>
+    
+    <h2>1. Informasi yang Dikumpulkan</h2>
+    <p>YouTube Video Counter hanya mengumpulkan dan menyimpan data berikut di perangkat Anda:</p>
+    <ul>
+      <li><strong>Jumlah video yang ditonton:</strong> Penghitungan harian dan total sepanjang masa</li>
+      <li><strong>ID video YouTube:</strong> Untuk mencegah penghitungan duplikat (hanya ID, bukan konten video)</li>
+      <li><strong>Tanggal tontonan:</strong> Untuk histori harian dan statistik</li>
+      <li><strong>Waktu update:</strong> Timestamp terakhir kali data diperbarui</li>
+    </ul>
+    
+    <h2>2. Bagaimana Data Digunakan</h2>
+    <p>Data yang dikumpulkan digunakan HANYA untuk:</p>
+    <ul>
+      <li>Menampilkan statistik tontonan video Anda di popup extension</li>
+      <li>Menghitung jumlah video harian dan total sepanjang masa</li>
+      <li>Mencegah video yang sama dihitung lebih dari sekali per hari</li>
+      <li>Menampilkan rata-rata video per hari dan hari aktif</li>
+    </ul>
+    
+    <h2>3. Penyimpanan Data</h2>
+    <p>Semua data disimpan menggunakan <strong>Chrome Storage Sync API</strong>, yang berarti:</p>
+    <ul>
+      <li>Data disimpan secara lokal di browser Anda</li>
+      <li>Data otomatis disinkronkan ke akun Google Anda melalui Chrome Sync</li>
+      <li>Data dapat diakses di perangkat lain jika Anda login dengan akun Google yang sama</li>
+      <li>Tidak ada server eksternal atau database pihak ketiga yang digunakan</li>
+    </ul>
+    
+    <div class="highlight">
+      <strong>Penting:</strong> Kami TIDAK memiliki akses ke data Anda. Data hanya tersimpan di ekosistem Google Chrome milik Anda sendiri.
+    </div>
+    
+    <h2>4. Berbagi Data dengan Pihak Ketiga</h2>
+    <p><strong>Extension ini TIDAK pernah:</strong></p>
+    <ul>
+      <li>Mengirim data ke server eksternal</li>
+      <li>Membagikan data Anda ke pihak ketiga</li>
+      <li>Menjual atau menukar data Anda</li>
+      <li>Menggunakan layanan analytics atau tracking pihak ketiga</li>
+      <li>Menampilkan iklan atau konten berbayar</li>
+    </ul>
+    
+    <h2>5. Izin yang Digunakan</h2>
+    <p>Extension ini meminta izin berikut:</p>
+    <ul>
+      <li><strong>storage:</strong> Untuk menyimpan data penghitung video Anda secara lokal</li>
+      <li><strong>alarms:</strong> Untuk membersihkan data lama secara otomatis (mencegah storage penuh)</li>
+      <li><strong>host_permissions (*.youtube.com):</strong> Untuk mendeteksi video yang sedang diputar di YouTube</li>
+    </ul>
+    
+    <h2>6. Keamanan Data</h2>
+    <p>Keamanan data Anda dijaga oleh:</p>
+    <ul>
+      <li>Google Chrome Storage API yang terenkripsi</li>
+      <li>Tidak ada transmisi data ke server eksternal</li>
+      <li>Extension berjalan secara offline (tidak memerlukan koneksi internet)</li>
+      <li>Kode sumber terbuka dan dapat diaudit</li>
+    </ul>
+    
+    <h2>7. Hak Pengguna</h2>
+    <p>Anda memiliki kendali penuh atas data Anda:</p>
+    <ul>
+      <li><strong>Menghapus data:</strong> Uninstall extension akan menghapus semua data lokal</li>
+      <li><strong>Menonaktifkan sync:</strong> Matikan Chrome Sync di pengaturan browser</li>
+      <li><strong>Melihat data:</strong> Buka Chrome DevTools → Application → Storage</li>
+    </ul>
+    
+    <h2>8. Data Anak-Anak</h2>
+    <p>Extension ini tidak secara khusus menargetkan anak-anak di bawah 13 tahun. Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak. Jika Anda adalah orang tua dan mengetahui anak Anda menggunakan extension ini, Anda dapat uninstall extension tersebut.</p>
+    
+    <h2>9. Perubahan Kebijakan Privasi</h2>
+    <p>Jika kami melakukan perubahan pada kebijakan privasi ini, kami akan memperbarui tanggal "Terakhir diperbarui" di bagian atas halaman ini. Perubahan signifikan akan diinformasikan melalui update extension.</p>
+    
+    <h2>10. Kontak</h2>
+    <div class="contact">
+      <p>Jika Anda memiliki pertanyaan tentang kebijakan privasi ini, silakan hubungi:</p>
+      <p><strong>Email:</strong> [email-anda@example.com]</p>
+      <p><strong>Chrome Web Store:</strong> YouTube Video Counter Extension</p>
+    </div>
+    
+    <hr style="margin: 30px 0; border: none; border-top: 1px solid #ddd;">
+    
+    <p style="text-align: center; color: #666; font-size: 0.9em;">
+      © 2026 YouTube Video Counter. Extension ini tidak berafiliasi dengan YouTube atau Google LLC.
+    </p>
+  </div>
+</body>
+</html>
